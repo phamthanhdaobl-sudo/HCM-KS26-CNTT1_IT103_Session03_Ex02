@@ -1,4 +1,4 @@
-# HCM-KS26-CNTT1_IT103_Session03_Ex0Ẽ02
+# HCM-KS26-CNTT1_IT103_Session03_Ex02
 BÀI TẬP UX/UI: WIREFRAME MÀN HÌNH HỒ SƠ HỘI VIÊN VÀ XÁC THỰC HỌC SINH, SINH VIÊN
 
 Họ và tên: Phạm Thành Đạo
